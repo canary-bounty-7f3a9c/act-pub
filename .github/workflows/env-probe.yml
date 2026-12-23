@@ -9,3 +9,5 @@ jobs:
     steps:
       - run: echo "ref=$GITHUB_REF actor=$GITHUB_ACTOR event=$GITHUB_EVENT_NAME"; printf %s "$CANARY_SECRET" | sha256sum
         env: { CANARY_SECRET: "${{ secrets.CANARY_SECRET }}" }
+
+# canary-b-7f3a9c marker
